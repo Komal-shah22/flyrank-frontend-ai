@@ -46,6 +46,24 @@ FlyRank Frontend AI Engineering Internship - A modern web application demonstrat
 - Keep business logic separate from UI components
 - Write accessible HTML (ARIA labels, semantic elements)
 
+### Form Validation Rules
+- Validate form inputs on blur for immediate user feedback
+- Clear validation errors when fields become valid (delete from errors object, don't set to undefined)
+- Always prevent form submission if validation errors exist
+- Display inline error messages with aria-describedby linking errors to inputs
+- Use aria-invalid on inputs with validation errors
+
+### Memory Management
+- Always clean up setTimeout/setInterval in useEffect return function
+- Store timeout IDs in refs when they need to be cleared on unmount or re-trigger
+- Prevent memory leaks by canceling async operations on component unmount
+
+### Component Extraction
+- Extract UI components when the same pattern appears more than twice
+- Create reusable components in components/ui/ for form elements (Input, Button, Checkbox)
+- Each reusable component should have a corresponding TypeScript interface in types/
+- Validation logic belongs in lib/, not in UI components
+
 ## AI Development Assistant
 
 **Claude Code** is integrated into the development workflow to:
